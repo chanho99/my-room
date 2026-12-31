@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# MyRoom
+> 실제 방을 3D로 재현하고, 가구를 배치하며 빛과 그림자를 바꿔 보는 웹 앱
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<br>
 
-Currently, two official plugins are available:
+## 📅 Project Information
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 개발 기간 : 2026.12
+- 개발 인원 : 1명
 
-## React Compiler
+<br>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+<h4>🧊 3D Graphics</h4>
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-%23000000?style=flat-square&logo=threedotjs&logoColor=white">
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+<h4>🎨 Frontend</h4>
+<div>
+  <img alt="React" src="https://img.shields.io/badge/React-%2361DAFB?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6?style=flat-square&logo=TypeScript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-%23646CFF?style=flat-square&logo=Vite&logoColor=white">
+</div>
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+<h4>🐍 Tools</h4>
+<div>
+  <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-%23013243?style=flat-square&logo=numpy&logoColor=white">
+</div>
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+<br>
+
+## ✨ Features
+
+<br>
+
+## 🚀 Getting Started
+
+<br>
+
+## 📚 Docs
